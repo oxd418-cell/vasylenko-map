@@ -33,9 +33,11 @@ var IMG=[
  "assets/works/w17.webp",
  "assets/works/w18.webp",
  "assets/works/w19.webp",
- "assets/works/w20.webp"
+ "assets/works/w20.webp",
+ "assets/works/w21.webp",
+ "assets/works/w22.webp"
 ];
-var IAR=[0.739, 0.58, 1.023, 0.329, 4.291, 4.906, 4.692, 4.274, 4.7, 3.266, 1.866, 3.259, 4.532, 4.532, 3.565, 0.959, 1.74, 4.311, 1.734,1.0];
+var IAR=[0.739, 0.58, 1.023, 0.329, 4.291, 4.906, 4.692, 4.274, 4.7, 3.266, 1.866, 3.259, 4.532, 4.532, 3.565, 0.959, 1.74, 4.311, 1.734,1.0,0.976,1.171];
 
 var W=[
  {id:1,lat:50.45226,lng:30.50935,t:{uk:"Робота 1",en:"Work 1"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:0},
@@ -58,5 +60,7 @@ var W=[
  {id:18,lat:50.46088,lng:30.51623,t:{uk:"Робота 18",en:"Work 18"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:17},
  {id:19,lat:50.46065,lng:30.52008,t:{uk:"Робота 19",en:"Work 19"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:18},
  {id:20,lat:50.45361,lng:30.51044,t:{uk:"Робота 20",en:"Work 20"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:19},
+ {id:21,lat:50.45447,lng:30.50975,t:{uk:"Робота 21",en:"Work 21"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:20},
+ {id:22,lat:50.45447,lng:30.50987,t:{uk:"Робота 22",en:"Work 22"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:21},
  {id:99,lat:50.45599,lng:30.51760,t:{uk:"Тест: зниклий об’єкт",en:"Test: a vanished piece"},d:{uk:"Так виглядатиме робота, якої вже немає. Ми приймаємо це як частину проєкту.",en:"This is how a work that is no longer there will look. We accept this as part of the project."},ok:false,img:-1}
 ];
