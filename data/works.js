@@ -47,7 +47,7 @@ var IAR=[0.739, 0.58, 1.023, 0.329, 4.291, 4.906, 4.692, 4.274, 4.7, 3.266, 1.86
 
 var W=[
  {id:1,lat:50.45226,lng:30.50935,t:{uk:"Робота 1",en:"Work 1"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:0},
- {id:2,lat:50.45272,lng:30.51265,t:{uk:"Робота 2",en:"Work 2"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:1},
+ {id:2,lat:50.45378,lng:30.51058,t:{uk:"Робота 2",en:"Work 2"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:1},
  {id:3,lat:50.45411,lng:30.51281,t:{uk:"Робота 3",en:"Work 3"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:2},
  {id:4,lat:50.45228,lng:30.51047,t:{uk:"Робота 4",en:"Work 4"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:3},
  {id:5,lat:50.45039,lng:30.51018,t:{uk:"Робота 5",en:"Work 5"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:4},
@@ -57,7 +57,7 @@ var W=[
  {id:9,lat:50.44853,lng:30.51155,t:{uk:"Робота 9",en:"Work 9"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:8},
  {id:10,lat:50.44806,lng:30.51485,t:{uk:"Робота 10",en:"Work 10"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:9},
  {id:11,lat:50.45131,lng:30.51258,t:{uk:"Робота 11",en:"Work 11"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:10},
- {id:12,lat:50.46577,lng:30.51650,t:{uk:"Робота 12",en:"Work 12"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:11},
+ {id:12,lat:50.45378,lng:30.51070,t:{uk:"Робота 12",en:"Work 12"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:11},
  {id:13,lat:50.45594,lng:30.51097,t:{uk:"Робота 13",en:"Work 13"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:12},
  {id:14,lat:50.45489,lng:30.51361,t:{uk:"Робота 14",en:"Work 14"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:13},
  {id:15,lat:50.46298,lng:30.51788,t:{uk:"Робота 15",en:"Work 15"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:14},
