@@ -75,5 +75,6 @@ var W=[
  {id:27,lat:50.45253,lng:30.51002,t:{uk:"Робота 27",en:"Work 27"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:26},
  {id:28,lat:50.45253,lng:30.51014,t:{uk:"Робота 28",en:"Work 28"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:27},
  {id:29,lat:50.45489,lng:30.51361,t:{uk:"Робота 29",en:"Work 29"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:12},
+ {id:30,lat:50.46619,lng:30.51550,t:{uk:"Робота 30",en:"Work 30"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:12},
  {id:99,lat:50.45599,lng:30.51760,t:{uk:"Тест: зниклий об’єкт",en:"Test: a vanished piece"},d:{uk:"Так виглядатиме робота, якої вже немає. Ми приймаємо це як частину проєкту.",en:"This is how a work that is no longer there will look. We accept this as part of the project."},ok:false,img:-1}
 ];
