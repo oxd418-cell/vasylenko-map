@@ -52,7 +52,7 @@ var W=[
  {id:4,lat:50.45228,lng:30.51047,t:{uk:"Робота 4",en:"Work 4"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:3},
  {id:5,lat:50.45039,lng:30.51018,t:{uk:"Робота 5",en:"Work 5"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:4},
  {id:6,lat:50.46833,lng:30.51511,t:{uk:"Робота 6",en:"Work 6"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:5},
- {id:7,lat:50.45159,lng:30.51029,t:{uk:"Робота 7",en:"Work 7"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:6},
+ {id:7,lat:50.45222,lng:30.51101,t:{uk:"Робота 7",en:"Work 7"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:6},
  {id:8,lat:50.44923,lng:30.52008,t:{uk:"Робота 8",en:"Work 8"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:7},
  {id:9,lat:50.46603,lng:30.51794,t:{uk:"Робота 9",en:"Work 9"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:8},
  {id:10,lat:50.44806,lng:30.51485,t:{uk:"Робота 10",en:"Work 10"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:9},
