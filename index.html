@@ -27,7 +27,7 @@ nav{display:flex;gap:2px;flex:none}
 @media(max-width:430px){nav [data-go=about]{display:none}}
 nav button{background:none;border:0;color:var(--muted);font:inherit;font-size:13.5px;padding:8px 9px;border-radius:9px;cursor:pointer}
 nav button:hover{color:var(--ink);background:var(--chip)}
-.tag{display:inline-block;padding:1px 6px;border-radius:6px;background:var(--accent);color:var(--accent-ink);font-size:10px;font-weight:700;vertical-align:2px;margin-left:4px}
+.tag{display:inline;padding:0;background:none;color:inherit;font:inherit}
 section{scroll-margin-top:calc(var(--head) + 6px)}
 .btn{display:inline-block;text-align:center;text-decoration:none;font:inherit;font-size:15px;padding:13px 18px;border-radius:13px;border:1px solid var(--line);background:var(--btn);color:var(--ink);cursor:pointer}
 .btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
@@ -149,7 +149,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);f
 </head>
 <body>
 <header><div class="wrap">
-  <div class="logo" id="logo"><span data-i="title"></span><small><span data-i="place"></span> <span class="tag" data-i="test"></span></small></div>
+  <div class="logo" id="logo"><span data-i="title"></span><small><span data-i="place"></span> · <span class="tag" data-i="test"></span></small></div>
   <nav><button id="lang" aria-label="Language / Мова">EN</button></nav>
 </div></header>
 
@@ -198,7 +198,7 @@ uk:{title:"Дикий захід × Марія Василенко",place:"Зол
  a1:"Роботи на алюмінії з’являються в місті без запрошення: на стінах, деревах і стовпах. Без відкриття й без анонсу.",
  a2:"Ми не знаємо, скільки вони проживуть. Це частина проєкту.",
  a3:"Вам не треба знаходити всі. Якщо ви побачили одну, зупинилися на кілька секунд і пішли далі, цього вже достатньо.",
- aNote:"Тестовий текст. Справжній напишемо разом з Марією.",footer:"Дикий захід × Марія Василенко · тестова версія",
+ aNote:"Тестовий текст. Справжній напишемо разом з Марією.",footer:"Дикий захід × Марія Василенко",
  closeMap:"✕ Закрити мапу",workPage:"Відкрити сторінку роботи",workNo:"Робота № ",on:"Висить",gone:"Зникла",mapAlt:"Мапа",themeLbl:"Світла або темна тема"},
 en:{title:"Wild West × Maria Vasylenko",place:"Zoloti Vorota · Podil",test:"Kyiv",nMap:"Map",nGallery:"Works",nAbout:"About",
  moreWorks:"Where to find more works →",route:"Get directions",heroH:"Art without an invitation",
@@ -208,7 +208,7 @@ en:{title:"Wild West × Maria Vasylenko",place:"Zoloti Vorota · Podil",test:"Ky
  a1:"The works, printed on aluminium, appear in the city without an invitation: on walls, trees and poles. No opening, no announcement.",
  a2:"We don’t know how long they will last. That is part of the project.",
  a3:"You don’t have to find them all. If you saw one, stopped for a few seconds and walked on, that is enough.",
- aNote:"Placeholder text. We will write the real one together with Maria.",footer:"Wild West × Maria Vasylenko · test version",
+ aNote:"Placeholder text. We will write the real one together with Maria.",footer:"Wild West × Maria Vasylenko",
  closeMap:"✕ Close map",workPage:"Open the work page",workNo:"Work No. ",on:"Still up",gone:"Gone",mapAlt:"Map",themeLbl:"Light or dark theme"}
 };
 var lang='uk';
