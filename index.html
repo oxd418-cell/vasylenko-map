@@ -190,7 +190,7 @@ var IW=1900,IH=2516;
 
 // ТЕСТОВІ дані: x,y — відсотки на мапі; ok:false — зникла
 var T={
-uk:{title:"Дикий захід × Марія Василенко",place:"Золоті Ворота · Поділ",test:"ТЕСТ",nMap:"Мапа",nGallery:"Роботи",nAbout:"Про проєкт",
+uk:{title:"Дикий захід × Марія Василенко",place:"Золоті Ворота · Поділ",test:"Київ",nMap:"Мапа",nGallery:"Роботи",nAbout:"Про проєкт",
  moreWorks:"Де ще знайти роботи →",route:"Прокласти маршрут",heroH:"Мистецтво без запрошення",
  heroP:"Роботи Марії Василенко з’явилися на стінах, деревах і стовпах Золотих Воріт та Подолу. Достатньо підняти очі.",
  openMap:"Відкрити мапу",about:"Про проєкт",mapH:"Роботи на мапі міста",mapMore:"Де ще знайти наші роботи",mapLead:"Щоб переміщуватися мапою, натисніть кнопку «На весь екран».",expand:"⤢ На весь екран",
@@ -200,7 +200,7 @@ uk:{title:"Дикий захід × Марія Василенко",place:"Зол
  a3:"Вам не треба знаходити всі. Якщо ви побачили одну, зупинилися на кілька секунд і пішли далі, цього вже достатньо.",
  aNote:"Тестовий текст. Справжній напишемо разом з Марією.",footer:"Дикий захід × Марія Василенко · тестова версія",
  closeMap:"✕ Закрити мапу",workPage:"Відкрити сторінку роботи",workNo:"Робота № ",on:"Висить",gone:"Зникла",mapAlt:"Мапа",themeLbl:"Світла або темна тема"},
-en:{title:"Wild West × Maria Vasylenko",place:"Zoloti Vorota · Podil",test:"TEST",nMap:"Map",nGallery:"Works",nAbout:"About",
+en:{title:"Wild West × Maria Vasylenko",place:"Zoloti Vorota · Podil",test:"Kyiv",nMap:"Map",nGallery:"Works",nAbout:"About",
  moreWorks:"Where to find more works →",route:"Get directions",heroH:"Art without an invitation",
  heroP:"Maria Vasylenko’s works have appeared on the walls, trees and poles of Zoloti Vorota and Podil. Just look up.",
  openMap:"Open the map",about:"About the project",mapH:"Works on the city map",mapMore:"Where to find more of our works",mapLead:"To move around the map, tap the “Full screen” button.",expand:"⤢ Full screen",
@@ -219,7 +219,7 @@ function wd(w){return w.d[lang]}
 
 function byId(id){return W.filter(function(x){return x.id==id})[0]}
 function gmaps(w){var lat=(w.lat!=null?w.lat:50.4695-w.y/100*0.0233).toFixed(5),lng=(w.lng!=null?w.lng:30.5055+w.x/100*0.0275).toFixed(5);return 'https://www.google.com/maps/search/?api=1&query='+lat+','+lng}
-function stat(el,w){el.className='st '+(w.ok?'ok':'no');el.textContent=w.ok?t('on'):t('gone')}
+function stat(el,w){if(w.ok==null){el.className='st';el.style.display='none';return}el.style.display='';el.className='st '+(w.ok?'ok':'no');el.textContent=w.st?(w.st[lang]||w.st.uk):(w.ok?t('on'):t('gone'))}
 
 /* ---------- мапа ---------- */
 var fromPin=false;
@@ -231,7 +231,9 @@ var LB=[{x:28.6,y:88.7,uk:'Золоті Ворота',en:'Golden Gate',c:'sm l'}
 LB.forEach(function(l){var d=document.createElement('div');d.className='lbl'+(l.c?' '+l.c:'');d.style.left=(l.x/100*IW)+'px';d.style.top=(l.y/100*IH)+'px';d.textContent=l[lang]||l.uk;if(l.r!==undefined)d.style.setProperty('--r',l.r+'deg');l.el=d;stage.appendChild(d)});
 var FR={lon0:30.5055,lon1:30.5330,lat1:50.4695,lat0:50.4462};/* кадр assets/map.jpg: змінюєш мапу — міняй тут і в tools/gen_map.py */
 W.forEach(function(w){if(w.lat!=null&&w.lng!=null){w.x=(w.lng-FR.lon0)/(FR.lon1-FR.lon0)*100;w.y=(FR.lat1-w.lat)/(FR.lat1-FR.lat0)*100}});
+var PW=W.filter(function(w){return w.x!=null&&isFinite(w.x)});
 W.forEach(function(w){
+  if(w.x==null||!isFinite(w.x))return;
   var b=document.createElement('button');b.className='pin'+(w.ok?'':' gone');b.id='pin'+w.id;
   b.style.left=(w.x/100*IW)+'px';b.style.top=(w.y/100*IH)+'px';b.setAttribute('aria-label',wt(w));b.innerHTML='<i></i>';
   if(w.img>=0)b.firstChild.style.backgroundImage='url('+IMG[w.img]+')';
@@ -249,13 +251,13 @@ function clamp(){var w=IW*S,h=IH*S;
 var lastSp=0,FF=1;
 function spread(){
   if(S===lastSp)return;lastSp=S;
-  var GAP=2,MAXD=(window.PC&&window.PC.maxd!=null)?window.PC.maxd:18,n=W.length,P=[],i,j,it;
-  for(i=0;i<n;i++){var a=W[i],X=a.x/100*IW*S,Y=a.y/100*IH*S;P.push({x:X,y:Y,x0:X,y0:Y})}
+  var GAP=2,MAXD=(window.PC&&window.PC.maxd!=null)?window.PC.maxd:18,n=PW.length,P=[],i,j,it;
+  for(i=0;i<n;i++){var a=PW[i],X=a.x/100*IW*S,Y=a.y/100*IH*S;P.push({x:X,y:Y,x0:X,y0:Y})}
   for(it=0;it<40;it++){
     var moved=false;
     for(i=0;i<n;i++)for(j=i+1;j<n;j++){
       var dx=P[j].x-P[i].x,dy=P[j].y-P[i].y;
-      var ox=(W[i].pw+W[j].pw)*FF/2+GAP-Math.abs(dx),oy=(W[i].ph+W[j].ph)*FF/2+GAP-Math.abs(dy);
+      var ox=(PW[i].pw+PW[j].pw)*FF/2+GAP-Math.abs(dx),oy=(PW[i].ph+PW[j].ph)*FF/2+GAP-Math.abs(dy);
       if(ox>0&&oy>0){
         moved=true;
         if(dx===0&&dy===0){var an=(i*7+j*3)*0.9;dx=Math.cos(an);dy=Math.sin(an)}
@@ -266,10 +268,10 @@ function spread(){
     }
     for(i=0;i<n;i++){var ex=P[i].x-P[i].x0,ey=P[i].y-P[i].y0,d=Math.hypot(ex,ey);
       if(d>MAXD){P[i].x=P[i].x0+ex/d*MAXD;P[i].y=P[i].y0+ey/d*MAXD}}
-    for(i=0;i<n;i++){P[i].x=Math.min(IW*S-W[i].pw*FF/2,Math.max(W[i].pw*FF/2,P[i].x));P[i].y=Math.min(IH*S-W[i].ph*FF/2,Math.max(W[i].ph*FF/2,P[i].y))}
+    for(i=0;i<n;i++){P[i].x=Math.min(IW*S-PW[i].pw*FF/2,Math.max(PW[i].pw*FF/2,P[i].x));P[i].y=Math.min(IH*S-PW[i].ph*FF/2,Math.max(PW[i].ph*FF/2,P[i].y))}
     if(!moved)break;
   }
-  for(i=0;i<n;i++){var q=W[i],ex=P[i].x-P[i].x0,ey=P[i].y-P[i].y0,L=Math.hypot(ex,ey);
+  for(i=0;i<n;i++){var q=PW[i],ex=P[i].x-P[i].x0,ey=P[i].y-P[i].y0,L=Math.hypot(ex,ey);
     q.el.style.left=(P[i].x/S)+'px';q.el.style.top=(P[i].y/S)+'px';
     if(L>22&&!(window.PC&&window.PC.nodots)){q.an.style.display='block';q.an.style.left=(P[i].x0/S)+'px';q.an.style.top=(P[i].y0/S)+'px';q.an.style.width=L+'px';q.an.style.transform='scale('+(1/S)+') rotate('+Math.atan2(ey,ex)+'rad)'}
     else q.an.style.display='none'}
@@ -281,7 +283,7 @@ function fit(){CW=view.clientWidth;CH=view.clientHeight;
 function zoomAt(f,cx,cy){var ns=Math.min(MAX,Math.max(MIN,S*f));f=ns/S;TX=cx-(cx-TX)*f;TY=cy-(cy-TY)*f;S=ns;apply()}
 function focusOn(w,sc){S=Math.min(MAX,Math.max(MIN,sc||Math.max(S,COV*1.6)));
   TX=CW/2-w.x/100*IW*S;TY=CH*0.26-w.y/100*IH*S;apply()}
-function markPin(w){W.forEach(function(o){o.el.classList.toggle('on',o===w)})}
+function markPin(w){W.forEach(function(o){if(o.el)o.el.classList.toggle('on',o===w)})}
 
 function enterFull(){
   full=true;view.classList.add('full');document.body.classList.add('fullmode');document.body.style.overflow='hidden';
@@ -354,7 +356,7 @@ function applyLang(){
   Array.prototype.forEach.call(document.querySelectorAll('[data-i]'),function(e){e.textContent=t(e.getAttribute('data-i'))});
   $('lang').textContent=lang==='uk'?'EN':'UA';
   stage.querySelector('img').alt=t('mapAlt');
-  W.forEach(function(w){w.el.setAttribute('aria-label',wt(w))});
+  W.forEach(function(w){if(w.el)w.el.setAttribute('aria-label',wt(w))});
   if(!work.hidden&&cur&&cur.id)showWork(cur,true); else document.title=t('title');
   if(shown){$('sT').textContent=wt(shown);stat($('sS'),shown)}
 }
