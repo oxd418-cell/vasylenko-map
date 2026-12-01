@@ -235,7 +235,7 @@ W.forEach(function(w){if(w.lat!=null&&w.lng!=null){w.x=(w.lng-FR.lon0)/(FR.lon1-
 var PW=W.filter(function(w){return w.x!=null&&isFinite(w.x)});
 W.forEach(function(w){
   if(w.x==null||!isFinite(w.x))return;
-  var b=document.createElement('button');b.className='pin'+(w.ok?'':' gone');b.id='pin'+w.id;
+  var b=document.createElement('button');b.className='pin'+(w.ok===false?' gone':'');b.id='pin'+w.id;
   b.style.left=(w.x/100*IW)+'px';b.style.top=(w.y/100*IH)+'px';b.setAttribute('aria-label',wt(w));b.innerHTML='<i></i>';
   if(w.img>=0)b.firstChild.style.backgroundImage='url('+IMG[w.img]+')';
   w.pw=40;w.ph=40;if(w.img>=0&&typeof IAR!=='undefined'){var q=IAR[w.img]||1,k=Math.sqrt(q),m=(typeof ISZ!=='undefined'&&ISZ[w.img])||1;w.pw=Math.min(60,28*k)*m;w.ph=Math.min(40,28/k)*m;b.style.width=w.pw+'px';b.style.height=w.ph+'px'}
