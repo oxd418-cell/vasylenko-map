@@ -217,6 +217,7 @@ function t(k){return T[lang][k]}
 function wt(w){return w.t[lang]}
 function wd(w){return w.d[lang]}
 
+W=W.filter(function(w){return !w.hide});/* hide:true в data/works.js — роботу тимчасово прибрано з сайту */
 function byId(id){return W.filter(function(x){return x.id==id})[0]}
 function gmaps(w){var lat=(w.lat!=null?w.lat:50.4695-w.y/100*0.0233).toFixed(5),lng=(w.lng!=null?w.lng:30.5055+w.x/100*0.0275).toFixed(5);return 'https://www.google.com/maps/search/?api=1&query='+lat+','+lng}
 function stat(el,w){if(w.ok==null){el.className='st';el.style.display='none';return}el.style.display='';el.className='st '+(w.ok?'ok':'no');el.textContent=w.st?(w.st[lang]||w.st.uk):(w.ok?t('on'):t('gone'))}
