@@ -44,7 +44,8 @@ var IMG=[
  "assets/icon/w27.webp",
  "assets/icon/w28.webp",
  "assets/icon/w29.webp",
- "assets/icon/w30.webp"
+ "assets/icon/w30.webp",
+ "assets/icon/w31.webp"
 ];
 var IMGL=[
  "assets/big/w01.webp",
@@ -76,11 +77,12 @@ var IMGL=[
  "assets/big/w27.webp",
  "assets/big/w28.webp",
  "assets/big/w29.webp",
- "assets/big/w30.webp"
+ "assets/big/w30.webp",
+ "assets/big/w31.webp"
 ];
 /* ISZ — множник розміру фігурки на мапі (індекс = номер картинки). 0.6 = на 40% менше */
 var ISZ={12:0.6,13:0.6};
-var IAR=[0.739,0.58,1.023,0.329,4.291,4.906,4.692,4.274,4.7,3.266,1.866,3.259,4.532,4.532,3.565,1.031,1.433,4.311,1.734,1.0,0.976,1.171,1.173,1.001,1.171,1.0,1.171,1.0,1.0,1.171];
+var IAR=[0.739,0.58,1.023,0.329,4.291,4.906,4.692,4.274,4.7,3.266,1.866,3.259,4.532,4.532,3.565,1.031,1.433,4.311,1.734,1.0,0.976,1.171,1.173,1.001,1.171,1.0,1.171,1.0,1.0,1.171,1.877];
 
 var W=[
  {id:1,lat:50.46619,lng:30.51797,t:{uk:"Робота 1",en:"Work 1"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:0},
@@ -110,5 +112,6 @@ var W=[
  {id:29,lat:50.45489,lng:30.51361,t:{uk:"Робота 29",en:"Work 29"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:12},
  {id:30,lat:50.46619,lng:30.51550,t:{uk:"Робота 30",en:"Work 30"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:12},
  {id:31,lat:50.45209,lng:30.51122,t:{uk:"Робота 31",en:"Work 31"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:28},
- {id:32,lat:50.45361,lng:30.51056,t:{uk:"Робота 32",en:"Work 32"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:29}
+ {id:32,lat:50.45361,lng:30.51056,t:{uk:"Робота 32",en:"Work 32"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:29},
+ {id:33,lat:50.45325,lng:30.50917,t:{uk:"Робота 33",en:"Work 33"},d:{uk:"Тут буде коротка фраза про цю роботу. Це тестовий текст.",en:"A short line about this work will go here. This is placeholder text."},ok:true,img:30}
 ];
