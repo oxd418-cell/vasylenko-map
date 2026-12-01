@@ -41,14 +41,14 @@ section{scroll-margin-top:calc(var(--head) + 6px)}
 /* сторінка роботи */
 #work{padding:22px 0 30px;background:var(--wgrad)}
 #work[hidden]{display:none}
-.pic{display:flex;justify-content:center;margin:6px 0 18px}
-.pic img{max-height:52vh;max-width:100%;object-fit:contain}
+.pic{display:flex;justify-content:center;margin:2px 0 12px}
+.pic img{max-height:24vh;max-width:60%;object-fit:contain}
 .pic.no{display:none}
 .n{font-size:12px;color:var(--muted);letter-spacing:.5px;text-transform:uppercase}
-#work h2{font-size:28px;line-height:1.15;margin:2px 0 10px}
+#work h2{font-size:24px;line-height:1.15;margin:2px 0 8px}
 .st{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;margin-bottom:14px}
 .st.ok{background:var(--okbg);color:var(--okfg)}.st.no{background:var(--nobg);color:var(--nofg)}
-#work p{font-size:17px;color:var(--soft);margin:0 0 20px}
+#work p{font-size:14.5px;line-height:1.5;color:var(--soft);margin:0 0 16px}
 .small{font-size:13px;color:var(--muted);margin-top:12px}
 .link{display:inline-block;background:none;border:0;padding:0;margin:0 18px 0 0;font:inherit;font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .links{display:flex;flex-wrap:wrap;gap:6px 0;padding-top:2px}
@@ -141,6 +141,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);f
 
 .anc{position:absolute;height:1.5px;background:rgba(36,35,31,.75);transform-origin:0 50%;pointer-events:none;display:none}
 .anc::before{content:"";position:absolute;left:-3px;top:-2.25px;width:6px;height:6px;border-radius:50%;background:#24231f;box-shadow:0 0 0 1.5px rgba(245,240,228,.9)}
+#wD{white-space:pre-line}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -333,7 +334,7 @@ var work=$('work');
 function showWork(w,keep){
   cur=w;markPin(w);work.hidden=false;var mh=$('mapHead');mh.setAttribute('data-i','mapMore');mh.textContent=t('mapMore');
   var p=$('wPic'),im=$('wImg');if(w.img>=0){im.src=(typeof IMGL!=='undefined'&&IMGL[w.img])||IMG[w.img];im.alt=wt(w);p.classList.remove('no')}else p.classList.add('no');
-  $('wN').textContent=t('workNo')+w.id;$('wT').textContent=wt(w);stat($('wS'),w);$('wD').textContent=wd(w);
+  $('wN').textContent=t('workNo')+w.id;$('wT').textContent=wt(w);stat($('wS'),w);$('wD').textContent=wd(w);$('wD').style.display=wd(w)?'':'none';
   document.title=wt(w)+' — '+t('title');
   if(!keep)window.scrollTo({top:0,behavior:fromPin?'smooth':'instant'});fromPin=false;
 }
